@@ -36,7 +36,7 @@ Durante este curso adquirí experiencia práctica en el uso de herramientas mode
 | Práctica 3 | Proyecto en Markdown |
 | Práctica 4 | Fórmulas matemáticas con LaTeX |
 | Práctica 5 | Diagramas Mermaid |
-| Práctica 6 | Entornos virtuales y bibliotecas de IA |
+| Práctica 6 | Entornos virtuales y bibliotecas para IA |
 | Práctica 7 | Aplicación de clasificación de imágenes con Gradio |
 | Práctica 8 | Publicación de aplicaciones en Hugging Face Spaces |
 
@@ -53,7 +53,7 @@ La aplicación permite:
 1. Cargar un archivo de audio.
 2. Generar una transcripción automática utilizando Whisper Small.
 3. Generar un resumen automático utilizando un modelo basado en BART.
-4. Presentar la información mediante una interfaz web accesible.
+4. Presentar los resultados mediante una interfaz web accesible.
 
 ### Tecnologías utilizadas
 
@@ -67,11 +67,19 @@ La aplicación permite:
 
 ### Mi participación
 
-**Integración del proyecto, documentación, control de versiones y despliegue de aplicaciones.**
+- Integración del proyecto.
+- Configuración de Git y GitHub.
+- Gestión del repositorio.
+- Documentación técnica.
+- Apoyo en despliegue y pruebas.
 
 ### Repositorio del proyecto
 
-<https://github.com/doripil-cloud/in1050-B4-Transcripcion>
+https://github.com/doripil-cloud/in1050-B4-Transcripcion
+
+### Aplicación publicada
+
+https://huggingface.co/spaces/doripil/whisper-small-transcriptor
 
 ---
 
@@ -79,16 +87,16 @@ La aplicación permite:
 
 Este portafolio incluye evidencia de:
 
-- Uso de Markdown para documentación.
-- Fórmulas matemáticas con LaTeX.
-- Diagramas Mermaid.
-- Configuración de entornos virtuales.
-- Instalación de bibliotecas para IA.
-- Desarrollo de aplicaciones con Gradio.
-- Uso de modelos de Hugging Face.
-- Publicación de Spaces en Hugging Face.
-- Trabajo colaborativo en GitHub.
-- Historial de commits realizados durante el curso.
+- Documentación de proyectos mediante Markdown.
+- Uso de fórmulas matemáticas con LaTeX.
+- Elaboración de diagramas Mermaid.
+- Creación y uso de entornos virtuales.
+- Instalación de bibliotecas para inteligencia artificial.
+- Integración de modelos abiertos de Hugging Face.
+- Desarrollo de interfaces con Gradio.
+- Publicación de aplicaciones en Hugging Face Spaces.
+- Uso de Git y GitHub para control de versiones.
+- Trabajo colaborativo mediante repositorios compartidos.
 
 ---
 
@@ -96,18 +104,24 @@ Este portafolio incluye evidencia de:
 
 ## GitHub
 
-<https://github.com/rlucianonery-spec>
+https://github.com/rlucianonery-spec
 
-## Proyecto Integrador
+## Repositorio del proyecto integrador
 
-<https://github.com/doripil-cloud/in1050-B4-Transcripcion>
+https://github.com/doripil-cloud/in1050-B4-Transcripcion
 
-## Space de Hugging Face
+## Aplicación desplegada
 
-(Pegar aquí la URL de tu Space de la práctica 8)
+https://huggingface.co/spaces/doripil/whisper-small-transcriptor
 
 ---
 
 # Reflexión final
 
-Este parcial permitió aplicar herramientas profesionales utilizadas en proyectos reales de inteligencia artificial. Además de utilizar modelos abiertos, se aprendió a documentar, versionar, desplegar y mantener aplicaciones completas, fortaleciendo habilidades tanto técnicas como colaborativas.
+Durante este parcial desarrollé competencias fundamentales para el trabajo con herramientas de inteligencia artificial. Aprendí a utilizar Git y GitHub para el control de versiones, a documentar proyectos utilizando Markdown, a trabajar con entornos virtuales de Python y a integrar modelos abiertos mediante la biblioteca Transformers de Hugging Face.
+
+Además, adquirí experiencia práctica en la creación de aplicaciones utilizando Gradio, así como en su despliegue mediante Hugging Face Spaces. Estas actividades permitieron comprender el flujo completo de desarrollo de una aplicación basada en inteligencia artificial, desde la selección del modelo y la implementación del código hasta la documentación y publicación del proyecto.
+
+El proyecto integrador representó una oportunidad para aplicar los conocimientos adquiridos durante el curso en una solución real. También permitió fortalecer habilidades de trabajo colaborativo, organización de repositorios, resolución de problemas técnicos y adaptación a nuevas herramientas tecnológicas.
+
+En general, este curso contribuyó significativamente al desarrollo de habilidades prácticas relacionadas con la inteligencia artificial, el procesamiento del lenguaje natural y el uso de plataformas modernas para la construcción de aplicaciones inteligentes.
