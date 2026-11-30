@@ -1,72 +1,113 @@
-\# Portafolio de Luciano Nery Reynoso Orozco
+# Portafolio de Luciano Nery Reynoso Orozco
 
+**Matrícula:** 198315-2  
+**Carrera:** Ingeniería en Inteligencia Artificial  
+**Materia:** IN1050 · Herramientas de Procesamiento para Inteligencia Artificial  
+**Profesor:** Arturo Navarro Saucedo  
+**Periodo:** Otoño 2026
 
+---
 
-\*\*GitHub:\*\* @rlucianonery-spec
+# Sobre mí
 
+Soy estudiante de Ingeniería en Inteligencia Artificial con interés en aprendizaje automático, procesamiento de lenguaje natural, visión por computadora y desarrollo de aplicaciones basadas en modelos de inteligencia artificial.
 
+Durante este curso adquirí experiencia práctica en el uso de herramientas modernas para el desarrollo de proyectos de IA, incluyendo Git, GitHub, Hugging Face, Gradio, Transformers, entornos virtuales de Python y despliegue de aplicaciones en la nube.
 
-Herramientas de Procesamiento para Inteligencia Artificial · Parcial III
+---
 
+# Competencias desarrolladas
 
+- Uso de Git y GitHub para control de versiones.
+- Creación y documentación de proyectos con Markdown.
+- Manejo de entornos virtuales en Python.
+- Uso de modelos abiertos mediante Hugging Face Transformers.
+- Desarrollo de interfaces con Gradio.
+- Despliegue de aplicaciones utilizando Hugging Face Spaces.
+- Trabajo colaborativo mediante repositorios compartidos.
+- Elaboración de documentación técnica.
 
-\## Sobre mí
+---
 
+# Prácticas realizadas
 
+| Práctica | Tema |
+|----------|------|
+| Práctica 3 | Proyecto en Markdown |
+| Práctica 4 | Fórmulas matemáticas con LaTeX |
+| Práctica 5 | Diagramas Mermaid |
+| Práctica 6 | Entornos virtuales y bibliotecas de IA |
+| Práctica 7 | Aplicación de clasificación de imágenes con Gradio |
+| Práctica 8 | Publicación de aplicaciones en Hugging Face Spaces |
 
-Soy estudiante de Ingeniería en Inteligencia Artificial con interés en el aprendizaje automático, el procesamiento de lenguaje natural y la integración de modelos de IA en aplicaciones reales. Durante este parcial aprendí a documentar proyectos en Markdown, utilizar Git y GitHub para el control de versiones y colaborar en repositorios compartidos.
+---
 
+# Proyecto integrador
 
+## Transcriptor y Resumidor Inteligente de Audio
 
-\## Prácticas
+Proyecto desarrollado en equipo para apoyar a estudiantes que utilizan grabaciones de clases como material de estudio.
 
+La aplicación permite:
 
+1. Cargar un archivo de audio.
+2. Generar una transcripción automática utilizando Whisper Small.
+3. Generar un resumen automático utilizando un modelo basado en BART.
+4. Presentar la información mediante una interfaz web accesible.
 
-- [Práctica 3: Proyecto en Markdown](practica-3/README.md)
+### Tecnologías utilizadas
 
+- Python
+- Transformers
+- PyTorch
+- Gradio
+- Hugging Face Spaces
+- Whisper Small
+- BART Summarizer
 
+### Mi participación
 
+**Integración del proyecto, documentación, control de versiones y despliegue de aplicaciones.**
 
+### Repositorio del proyecto
 
-\## Mi proyecto
+<https://github.com/doripil-cloud/in1050-B4-Transcripcion>
 
+---
 
+# Evidencias del parcial
 
-Proyecto integrador enfocado en la transcripción automática de audio a texto utilizando el modelo \*\*Whisper Small\*\*.
+Este portafolio incluye evidencia de:
 
+- Uso de Markdown para documentación.
+- Fórmulas matemáticas con LaTeX.
+- Diagramas Mermaid.
+- Configuración de entornos virtuales.
+- Instalación de bibliotecas para IA.
+- Desarrollo de aplicaciones con Gradio.
+- Uso de modelos de Hugging Face.
+- Publicación de Spaces en Hugging Face.
+- Trabajo colaborativo en GitHub.
+- Historial de commits realizados durante el curso.
 
+---
 
-\*\*Rol en el equipo:\*\* Integrador del modelo Whisper Small.
+# Enlaces de interés
 
+## GitHub
 
+<https://github.com/rlucianonery-spec>
 
-\*\*Repositorio del equipo:\*\*
+## Proyecto Integrador
 
+<https://github.com/doripil-cloud/in1050-B4-Transcripcion>
 
+## Space de Hugging Face
 
-\[IN1050-B4-Transcripcion](https://github.com/doripil-cloud/in1050-B4-Transcripcion)
+(Pegar aquí la URL de tu Space de la práctica 8)
 
+---
 
+# Reflexión final
 
-\## Evidencias del parcial
-
-
-
-Este portafolio incluye:
-
-
-
-\- Documentación de un proyecto en Markdown.
-
-\- Uso de fórmulas en LaTeX.
-
-\- Diagramas Mermaid.
-
-\- Evidencia visual de un modelo de Hugging Face.
-
-\- Comandos de terminal y Git.
-
-\- Historial de commits realizados desde Git Bash y GitHub.
-
-\- Trabajo colaborativo mediante repositorios compartidos.
-
+Este parcial permitió aplicar herramientas profesionales utilizadas en proyectos reales de inteligencia artificial. Además de utilizar modelos abiertos, se aprendió a documentar, versionar, desplegar y mantener aplicaciones completas, fortaleciendo habilidades tanto técnicas como colaborativas.
